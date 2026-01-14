@@ -34,12 +34,50 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <head>
     <meta charset="UTF-8">
     <title>Kalkulaator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
 </head>
 <body>
 
-<div class="container mt-5">
-    <h2 class="mb-4">Paketi hinna kalkulaator</h2>
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.php">Tervise Keskus</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.php">Avaleht</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="teenused.php">Teenused</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active fw-bold" href="kalkulaator.php">Kalkulaator</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.php#contact">Kontakt</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.php#cart">
+            <i class="fa fa-shopping-cart"></i> Ostukorv
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- SISU -->
+<div class="container" style="margin-top:100px; max-width:600px;">
+    <h2 class="mb-4 text-center">Paketi hinna kalkulaator</h2>
 
     <form method="post">
         <div class="mb-3">
@@ -61,15 +99,18 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             </label>
         </div>
 
-        <button type="submit" class="btn btn-primary">Arvuta</button>
+        <button type="submit" class="btn btn-primary w-100">Arvuta</button>
     </form>
 
     <?php if ($total !== null): ?>
-        <div class="alert alert-success mt-4">
+        <div class="alert alert-success mt-4 text-center">
             <strong>Kokkuhind:</strong> €<?= $total ?>
         </div>
     <?php endif; ?>
 </div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>

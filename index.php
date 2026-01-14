@@ -4,7 +4,7 @@ shuffle($images);
 ?>
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zxx">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -115,7 +115,7 @@ shuffle($images);
   <div class="container">
     <div class="row">
       <div class="col-xs-12 col-md-6 col-md-offset-1">
-        <h3>Planeeri Täna juba tervisekeskusesse!</h3>
+        <h2>Planeeri Täna juba tervisekeskusesse!</h2>
         <p>Alustage täna ja täitke meie vorm, et taotleda oma hinnangut</p>
       </div>
       <div class="col-xs-12 col-md-4 text-center"><a href="#contact" class="btn btn-custom btn-lg page-scroll">Hinnang</a></div>
@@ -214,7 +214,7 @@ shuffle($images);
           <div class="portfolio-item">
             <div class="hover-bg"> <a href="img/portfolio/01-large.jpg" title="Project Title" data-lightbox-gallery="gallery1">
               <div class="hover-text">
-                <h4>Lorem Ipsum</h4>
+                <h3>Lorem Ipsum</h3>
               </div>
               <img src="img/portfolio/01-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
           </div>
@@ -330,7 +330,7 @@ shuffle($images);
     </div>
     <div class="col-md-3 col-md-offset-1 contact-info">
       <div class="contact-item">
-        <h4>Kontakti Info</h4>
+        <h3>Kontakti Info</h3>
         <p><span>Address</span>Posti 12,<br>
           Haapsalu, 95604</p>
       </div>
@@ -354,32 +354,32 @@ shuffle($images);
       </div>
     </div>
   </div>
+  </div>
   <!-- Google Maps -->
-<div class="row">
+  <div class="row">
   <div class="col-md-12">
     <iframe
       src="https://www.google.com/maps?q=Posti%2012%20Haapsalu&t=&z=15&ie=UTF8&iwloc=&output=embed"
-      width="100%"
       height="300"
-      style="border:0; margin-top:30px;"
-      allowfullscreen
-      loading="lazy">
+      style="width:100%; border:0; margin-top:30px;"
+      loading="lazy"
+      allowfullscreen>
     </iframe>
   </div>
 </div>
-</div>
+
 <!-- Footer Section -->
 <div id="footer">
   <div class="container text-center">
-    <p>&copy; 2026 Tervisekeskus</a></p>
+  <p>&copy; 2026 Tervisekeskus</p>
   </div>
 </div>
-<script type="text/javascript" src="js/jquery.1.11.1.js"></script> 
-<script type="text/javascript" src="js/bootstrap.js"></script> 
-<script type="text/javascript" src="js/SmoothScroll.js"></script> 
-<script type="text/javascript" src="js/nivo-lightbox.js"></script> 
-<script type="text/javascript" src="js/jqBootstrapValidation.js"></script> 
-<script type="text/javascript" src="js/contact_me.js"></script> 
-<script type="text/javascript" src="js/main.js"></script>
+<script src="js/jquery.1.11.1.js"></script>
+<script src="js/bootstrap.js"></script>
+<script src="js/SmoothScroll.js"></script>
+<script src="js/nivo-lightbox.js"></script>
+<script src="js/jqBootstrapValidation.js"></script>
+<script src="js/contact_me.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
